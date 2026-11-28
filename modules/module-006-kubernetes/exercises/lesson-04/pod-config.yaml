@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: config-pod
+  namespace: lesson-04
+spec:
+  containers:
+  - name: web
+    image: nginx:1.27.4-alpine
+    envFrom:
+    - configMapRef:
+        name: app-config
+    volumeMounts:
+    - name: cfg
+      mountPath: /etc/config
+    - name: sec
+      mountPath: /etc/secret
+      readOnly: true
+  volumes:
+  - name: cfg
+    configMap:
+      name: app-config
+  - name: sec
+    secret:
+      secretName: app-secret

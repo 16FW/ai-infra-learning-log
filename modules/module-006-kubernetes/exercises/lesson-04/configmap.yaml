@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: lesson-04
+data:
+  LOG_LEVEL: "debug"
+  MODEL_NAME: "dummy-model-v1"
