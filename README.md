@@ -25,10 +25,10 @@ Data → Training Pipeline → Model Registry → CI/CD → Docker → Kubernete
 
 | 항목 | 내용 |
 |---|---|
-| **진행 중** | Module 006 — Kubernetes Introduction |
-| **완료한 모듈** | 001 Python, 002 Linux, 003 Git, 004 ML Basics, 005 Docker |
-| **다음 마일스톤** | Module 006 완료 후 **Project 01** (첫 포트폴리오 프로젝트) 시작 |
-| **마지막 업데이트** | 2026-11-28 |
+| **진행 중** | Project 01 — Simple Model API Deployment (설계 단계) |
+| **완료한 모듈** | 001 Python, 002 Linux, 003 Git, 004 ML Basics, 005 Docker, 006 Kubernetes |
+| **다음 마일스톤** | Project 01 완료 후 Module 007 (APIs & Web Services) |
+| **마지막 업데이트** | 2026-11-29 |
 
 ```
 Modules   ██████████░░░░░░░░░░  5 / 10
@@ -46,7 +46,7 @@ Projects  ░░░░░░░░░░░░░░░░░░░░  0 / 5
 | **003** | Git & Version Control | 내부 모델, branch/merge, remote, 협업 워크플로우, rebase, GitHub Actions | 이 학습 로그 레포를 branch → merge → tag 흐름으로 운영 | ✅ 완료 | [notes](modules/module-003-git/notes) |
 | **004** | ML Basics (PyTorch/TensorFlow) | 학습 루프, 평가 지표, ONNX/TorchScript, GPU 기초 | TODO | ✅ 완료 | [notes](modules/module-004-ml-basics/notes) |
 | **005** | Docker & Containerization | 이미지 레이어, multi-stage build, 네트워킹, 볼륨, Compose, 보안 | multi-stage 이미지 빌드, Compose `healthcheck`, non-root·read-only 컨테이너 | ✅ 완료 | [notes](modules/module-005-docker/notes) |
-| **006** | Kubernetes Introduction | Pod/Deployment/Service, ConfigMap/Secret, Helm, HPA | | 🔄 진행 중 | |
+| **006** | Kubernetes Introduction | Pod/Deployment/Service, ConfigMap/Secret, PV/PVC, Helm, 트러블슈팅 | kind 클러스터에 앱 배포·롤링 업데이트, 직접 만든 Helm 차트로 dev/prod 릴리스 배포, 고장 Pod 진단 | ✅ 완료 | [notes](modules/module-006-kubernetes/notes) |
 | **007** | APIs & Web Services | REST, FastAPI, 인증, rate limiting, Locust 부하 테스트 | | ⬜ 예정 | |
 | **008** | Databases & SQL | PostgreSQL, 인덱스/트랜잭션, Redis, SQLAlchemy, Alembic | | ⬜ 예정 | |
 | **009** | Monitoring & Logging Basics | SLI/SLO, Prometheus/PromQL, Grafana, 구조화 로깅 | | ⬜ 예정 | |
