@@ -13,7 +13,7 @@ k rollout history deployment/web
 예측: 옛 ReplicaSet은 0개로 남는다 / 직후 Pod는 4개 -> 둘 다 일치
 
 ## 측정 조건
-2026-11-28 19:0x, tradeproof 중지, kind k8s-lab(노드 2개), lesson-02 네임스페이스
+2026-11-28 19:0x, other-project 중지, kind k8s-lab(노드 2개), lesson-02 네임스페이스
 이전 태그 nginx:1.27-alpine(노드에 이미 있음) -> 새 태그 nginx:1.27.4-alpine(노드가 새로 받음)
 이미지 태그는 Docker Hub에서 미리 확인하지 않고 선택, 롤아웃 성공과 crictl(20.8MB)로 존재 확인
 
@@ -30,7 +30,7 @@ k rollout history deployment/web
 가설(미검증): maxSurge/maxUnavailable이 기본 25%
 
 ## 측정 조건
-2026-11-28 19:0x, tradeproof 중지, kind k8s-lab(노드 2개), lesson-02 네임스페이스
+2026-11-28 19:0x, other-project 중지, kind k8s-lab(노드 2개), lesson-02 네임스페이스
 이전 태그 nginx:1.27-alpine(노드에 이미 있음) -> 새 태그 nginx:1.27.4-alpine(노드가 새로 받음)
 이미지 태그는 Docker Hub에서 미리 확인하지 않고 선택, 롤아웃 성공과 crictl(20.8MB)로 존재 확인
 
