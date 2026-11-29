@@ -1,0 +1,11 @@
+replicaCount: 1
+image:
+  repository: nginx
+  tag: ""
+  pullPolicy: IfNotPresent
+service:
+  port: 80
+resources:
+  requests:
+    memory: 32Mi
+    cpu: 50m
