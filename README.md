@@ -3,8 +3,8 @@
 > **Junior AI Infrastructure Engineer**가 되기 위한 학습 기록입니다.
 > [ai-infra-junior-engineer-learning](https://github.com/ai-infra-curriculum/ai-infra-junior-engineer-learning) 커리큘럼(10 Modules + 5 Projects)을 순서대로 따라가며, 모듈마다 배운 개념을 기록합니다.
 
-![modules](https://img.shields.io/badge/modules-5%2F10%20done-blue)
-![current](https://img.shields.io/badge/now-Module%20006%20Kubernetes-orange)
+![modules](https://img.shields.io/badge/modules-6%2F10%20done-blue)
+![current](https://img.shields.io/badge/now-Project%2001%20Model%20API-orange)
 ![env](https://img.shields.io/badge/env-WSL2%20Ubuntu-informational)
 ![python](https://img.shields.io/badge/python-3.12-3776AB)
 
@@ -25,13 +25,13 @@ Data → Training Pipeline → Model Registry → CI/CD → Docker → Kubernete
 
 | 항목 | 내용 |
 |---|---|
-| **진행 중** | Project 01 — Simple Model API Deployment (설계 단계) |
+| **진행 중** | **Project 01** — Simple Model API Deployment → [ml-model-serving-api](https://github.com/16FW/ml-model-serving-api) |
 | **완료한 모듈** | 001 Python, 002 Linux, 003 Git, 004 ML Basics, 005 Docker, 006 Kubernetes |
-| **다음 마일스톤** | Project 01 완료 후 Module 007 (APIs & Web Services) |
+| **다음 마일스톤** | Project 01 완료 후 Module 007 (APIs & Web Services) 시작 |
 | **마지막 업데이트** | 2026-11-29 |
 
 ```
-Modules   ██████████░░░░░░░░░░  5 / 10
+Modules   ████████████░░░░░░░░  6 / 10
 Projects  ░░░░░░░░░░░░░░░░░░░░  0 / 5
 ```
 
@@ -46,7 +46,7 @@ Projects  ░░░░░░░░░░░░░░░░░░░░  0 / 5
 | **003** | Git & Version Control | 내부 모델, branch/merge, remote, 협업 워크플로우, rebase, GitHub Actions | 이 학습 로그 레포를 branch → merge → tag 흐름으로 운영 | ✅ 완료 | [notes](modules/module-003-git/notes) |
 | **004** | ML Basics (PyTorch/TensorFlow) | 학습 루프, 평가 지표, ONNX/TorchScript, GPU 기초 | TODO | ✅ 완료 | [notes](modules/module-004-ml-basics/notes) |
 | **005** | Docker & Containerization | 이미지 레이어, multi-stage build, 네트워킹, 볼륨, Compose, 보안 | multi-stage 이미지 빌드, Compose `healthcheck`, non-root·read-only 컨테이너 | ✅ 완료 | [notes](modules/module-005-docker/notes) |
-| **006** | Kubernetes Introduction | Pod/Deployment/Service, ConfigMap/Secret, PV/PVC, Helm, 트러블슈팅 | kind 클러스터에 앱 배포·롤링 업데이트, 직접 만든 Helm 차트로 dev/prod 릴리스 배포, 고장 Pod 진단 | ✅ 완료 | [notes](modules/module-006-kubernetes/notes) |
+| **006** | Kubernetes Introduction | Pod/Deployment/Service, ConfigMap/Secret, Helm, HPA | kind 로컬 클러스터(control-plane 1 + worker 1) 구성 후 Pod·Deployment 배포 | ✅ 완료 | [notes](modules/module-006-kubernetes/notes) |
 | **007** | APIs & Web Services | REST, FastAPI, 인증, rate limiting, Locust 부하 테스트 | | ⬜ 예정 | |
 | **008** | Databases & SQL | PostgreSQL, 인덱스/트랜잭션, Redis, SQLAlchemy, Alembic | | ⬜ 예정 | |
 | **009** | Monitoring & Logging Basics | SLI/SLO, Prometheus/PromQL, Grafana, 구조화 로깅 | | ⬜ 예정 | |
@@ -54,13 +54,13 @@ Projects  ░░░░░░░░░░░░░░░░░░░░  0 / 5
 
 ---
 
-## 🛠 Hands-on Projects (예정)
+## 🛠 Hands-on Projects
 
 프로젝트는 이 레포가 아닌 **프로젝트별 독립 레포**로 진행하고, 완료되면 아래 표에 링크를 연결합니다.
 
 | Project | 무엇을 만드나 | 주요 기술 | 선행 조건 | 상태 |
 |---|---|---|---|---|
-| **01** Simple Model API Deployment | 학습된 모델을 REST API로 서빙하고 Docker로 컨테이너화해 클라우드에 배포 | FastAPI, PyTorch, Docker, AWS, PostgreSQL | Module 001–006 | ⬜ 예정 |
+| **01** Simple Model API Deployment | 학습된 모델을 REST API로 서빙하고 Docker로 컨테이너화해 클라우드에 배포 | FastAPI, PyTorch, Docker, AWS, PostgreSQL | Module 001–006 | 🔄 진행 중 → [ml-model-serving-api](https://github.com/16FW/ml-model-serving-api) |
 | **02** Kubernetes Model Serving | Project 01의 API를 K8s에 올려 오토스케일링·로드밸런싱·무중단 배포 구성 | Kubernetes, Helm, NGINX Ingress, Prometheus, Grafana | Project 01, Module 006 | ⬜ 예정 |
 | **03** ML Pipeline with Experiment Tracking | 수집→전처리→학습→평가→배포 파이프라인 + 실험/데이터 버전 관리 | MLflow, Airflow/Prefect, DVC, Great Expectations | Project 01–02, Module 007–008 | ⬜ 예정 |
 | **04** Monitoring & Alerting System | ML 인프라 전체의 메트릭·대시보드·중앙 로그·알림 체계 구축 | Prometheus, Grafana, ELK, Alertmanager | Project 01–03, Module 009 | ⬜ 예정 |
